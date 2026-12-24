@@ -56,7 +56,7 @@
     },
     "dependencies": {
         "@base2/pretty-print-object": "1.0.2",
-        "axios": "1.20.0",
+        "axios": "1.22.0",
         "semver": "7.8.5",
         "ts-essentials": "10.2.1",
         "vscode-languageclient": "10.1.2",
